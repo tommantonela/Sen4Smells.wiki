@@ -1,5 +1,8 @@
 * [Home](https://github.com/tommantonela/ASE-tool/wiki)
-* [Getting Started](https://github.com/tommantonela/ASE-tool/wiki/Getting-Started)
-  * [Using ASE tool in your Java code](https://github.com/tommantonela/ASE-tool/wiki/Using-ASE-tool-in-your-Java-Code)
 * [Software Architecture](https://github.com/tommantonela/ASE-tool/wiki/Software-Architecture)
-* [CMD Example](https://github.com/tommantonela/ASE-tool/wiki/CMD-Example)
+* [Getting Started](https://github.com/tommantonela/ASE-tool/wiki/Getting-Started)
+  * [CMD Configuration](https://github.com/tommantonela/ASE-tool/wiki/CMD-Configuration)
+    * [CMD Usage Example](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example)
+  * [Using Sen4Smells in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code)
+    * [Extending the Tool](https://github.com/tommantonela/Sen4Smells/wiki/Extending-the-tool)
+
