@@ -11,6 +11,11 @@ The project can be build from the command line by executing in the folder contai
 ```
 $ mvn package
 ```
+It is recommended to execute a 
+```
+$ mvn clean
+```
+Before the package command.
 
 Alternatively, the project can be imported as a Maven project in your IDE of preference.
 
