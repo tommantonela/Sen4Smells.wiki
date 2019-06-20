@@ -33,6 +33,7 @@ Must contain the files needed for the evaluation. In principle, the needed files
 
 #### **Index** 
 Represents the Debt Index to analyse. It must be in accordante to the files provided as input. 
+Default value: `arcan`.
 
 #### **Versions** 
 Optional argument that allows to specify the span of versions to analyse. It accepts two arguments, which define the first and last version to consider in the analysis. It is important to note that the names of the versions passed as parameters _must_ match the names of the files in the `input path` without the extension. For example, given the following versions in the input path:
@@ -54,12 +55,14 @@ Invalid examples of `versions` parameterisation are:
 version1.jar version3.jar
 version2 versionN.jar
 ```
+Default value: all versions in the `input path`.
 
 #### **Level**
 Indicates the granularity level of the Sensitivity Analysis to perform. Supports three options:
 * smell-instance. Individually analyses the detected smells. The output is a ranking of _smells_. 
 * smell-type. Group smells according to their types. The output is a ranking of _smell types_.
 * package-group. Group smells according to the package their affect. In the case of cycles, the smell is assigned to every package involved in the cycle. The grouping works considering the set of top level packages. The output is a ranking of _packages_.
+Default value: `smell-instance`.
 
 #### **Sobol**
 Runs the Sobol analysis.
@@ -67,6 +70,7 @@ During the execution several files will be created on a directory called `sa` in
 
 #### **Logger**
 Specifies the desired logger level. It can be set to `WARNING`, `SEVERE`, `INFO` or `OFF`.
+Default value: `INFO`.
 
 The executable `.jar` provided as the release as well as the `.jar` created when executing the `mvn package` command is packaged with everything needed for running the tool. In case the following message appears on the console:
 ```
