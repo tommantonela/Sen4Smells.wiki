@@ -1,6 +1,6 @@
-Welcome to the ASE-tool wiki!
+Welcome to the _Sen4Smells_ wiki!
 
-The main functionality of the ASE-tool is providing assistence to engineers for interpretating Technical Debt metrics in terms problematic Architectural Smells and system packages.
+The main functionality of the _Sen4Smells_ is providing assistence to engineers for interpretating Technical Debt metrics in terms problematic Architectural Smells and system packages.
 
 ## Features
 
@@ -13,10 +13,10 @@ The main functionality of the ASE-tool is providing assistence to engineers for 
 This wiki provides some pages to get started (see also the list on the right hand side)
 
 * [Software Architecture](): Describes the architecture of the softare.
-* [Getting Started](https://github.com/tommantonela/ASE-tool/wiki/Getting-Started): Describes the features of ASE-tool, how to get the tool and its main dependencies.
-* [Using ASE tool in your Java code](https://github.com/tommantonela/ASE-tool/wiki/Using-ASE-tool-in-your-Java-Code): Describes how to get the sources and use the library on your own Java project.
-* [CMD Example](https://github.com/tommantonela/ASE-tool/wiki/Using-ASE-tool-in-your-Java-Code): Provides walk-through of the command line options and an example of use.
+* [Getting Started](https://github.com/tommantonela/Sen4Smells/wiki/Getting-Started): Describes the features of _Sen4Smells_, how to get the tool and its main dependencies.
+* [Using ASE tool in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code): Describes how to get the sources and use the library on your own Java project.
+* [CMD Example](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example): Provides walk-through of the command line options and an example of use.
 
 ## License
 
-ASE-tool is licenced under the Apache License V2.0. 
+_Sen4Smells_ is licenced under the Apache License V2.0. 
