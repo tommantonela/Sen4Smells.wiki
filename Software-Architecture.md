@@ -15,6 +15,13 @@ This stage builds the evolution history of the different AS across the range of 
 This final stage takes as input the smell evolution paths and the chosen Debt Index to report a ranking of smells (or other system elements) to the user. Given a Debt Index formulation, we see it as a black-box model that relates inputs (the feature values) to a numeric output (the index value for each system version). This model is exercised with the Sobol method, which is a global Sensitivity Analysis method for measuring the contribution of the inputs to the output variance (other SA methods are also possible). As a result, a sensitivity score (also known as Sobol index) is assigned to each AS. The higher the smell score, the higher the chance that variations in the DI are due to that smell. Thus, we interpret the score as the architecture sensitiveness of each smell regarding the whole system design.
 The SA can be performed at the level of AS (which is a fine-grained level) but also at other granularity levels. For instance, the user can be interested in grouping the AS according to the system packages or smell types. In the former case, the smell features are grouped accordingly, and the SA returns a ranking of critical packages. In terms of the tool concepts, this means that the DI can be decomposed using different criteria, and then adjust the SA processing.
 
+During the execution of this stage, several auxiliary files will be created:
+* _parameters_. Each variable (smell) and its range of value.
+* _parameterValues_. The values sampled by the sensitivity method for the parameters.
+* _objectiveValues_. The global Debt Index scores computed out of the parameter values.
+* _sobolIndices_. The Sobol indices for the parameter and objective values.
+All files will be deleted before finishing the execution.
+
 #### Index Decomposition Strategy
 For analyzing DI values, we propose a decomposition of the (global) index formula into its constituent parts. These parts
 (or elements) can refer to different granularity levels, namely:
