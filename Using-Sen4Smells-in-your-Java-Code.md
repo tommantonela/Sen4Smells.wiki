@@ -32,7 +32,7 @@ The latest Neon Eclipse can be downloaded from [here](http://www.eclipse.org/dow
 
 ### 2. Adding the Jar to a new Eclipse project
 
-1. Make sure you’ve downloaded [_ASE-tool_](https://github.com/tommantonela/ASE-tool/releases/latest).
+1. Make sure you’ve downloaded [_Sen4Smells_](https://github.com/tommantonela/ASE-tool/releases/latest).
 2. Create a new project in Eclipse. Find Java Build Path -> Libraries either during project creation or afterwards under “Package Explorer” -> RClick project -> Properties.
 3. “Add External Jars…” and select the downloaded ASE-tool.jar.
 
