@@ -105,7 +105,7 @@ Then, the Sensitivity Analysis starts by selecting the potential smells to analy
 [main] INFO  sensitivityAnalysis.InterfaceSensitivityAnalysis -     Individual smell groups: 2
 ```
 Once everything is set, the actual Sobol analysis starts.
- As it can be observed from the two smells that were discovered for this two versions, only 1 can be actually analysed. This corresponds to the fact that for the other smell the feature scores across versions did not suffer modifications. As a result, the sensitivity analysis cannot be run.
+ As it can be observed from the two smells that were discovered for this two versions, only 1 can be actually analysed. This corresponds to the fact that for the other smell the feature scores across versions did not suffer modifications. As a result, the sensitivity analysis cannot be run. In the case no smell survived the filtering, no sampling will be possible and the execution will end.
 
 ```
 [main] INFO  sensitivityAnalysis.sobol.DefaultSA - SENSITIVITY ANALYSIS - default
@@ -116,7 +116,7 @@ Once everything is set, the actual Sobol analysis starts.
 [main] DEBUG sensitivityAnalysis.sobol.SAnalysis - 	range for cd1 336.40000000000003 396.90000000000003
 [main] DEBUG sensitivityAnalysis.sobol.SAnalysis - 	skipped: 1
 ```
-Once the ranges are defined, parameters are sampled. In the case no smell survived the filtering, no sampling will be possible and the execution will end.
+ Once the ranges are defined, parameters are sampled.
 ```
 [main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl - 2. Sampling parameters (MOEA)...
 [main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     input file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
