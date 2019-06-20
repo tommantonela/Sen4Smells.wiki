@@ -17,6 +17,8 @@ $ mvn clean
 ```
 Before the package command.
 
+This `mvn` commands will create a target folder with both a packages `.jar` and an executable `.jar`. In both cases, dependencies are packed inside.
+
 Alternatively, the project can be imported as a Maven project in your IDE of preference.
 
 Example in Eclipse.
