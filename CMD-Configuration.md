@@ -78,6 +78,3 @@ And the output effectively only show `ERROR` messages, add the following flag to
 ```
 The `log4j2.xml` file can be found under `.\src\resources`.
 
-## Usage Example
-
-A video demonstrating usage cases can be found at https://youtu.be/XKmj7RQRvn4.
