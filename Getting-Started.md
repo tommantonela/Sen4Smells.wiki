@@ -6,7 +6,7 @@ This page covers the following topics related to obtaining the software library:
 
 For learning how to integrate _Sen4Smells_ to your Java Code, refer to the following [page](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code). 
 
-For running the tool check the page ["CMD Example"](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example") and its sub-pages.
+For running the tool check the page ["CMD Configuration"](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Configuration") and its sub-pages.
 
 ## Environment
 
