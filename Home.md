@@ -14,8 +14,8 @@ This wiki provides some pages to get started (see also the list on the right han
 
 * [Software Architecture](): Describes the architecture of the softare.
 * [Getting Started](https://github.com/tommantonela/Sen4Smells/wiki/Getting-Started): Describes the features of _Sen4Smells_, how to get the tool and its main dependencies.
-* [Using ASE tool in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code): Describes how to get the sources and use the library on your own Java project.
-* [CMD Example](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example): Provides walk-through of the command line options and an example of use.
+* [Using _Sen4Smells in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code): Describes how to get the sources and use the library on your own Java project.
+* [CMD Configuration](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example): Provides a walk-through of the command line options and an example of use.
 
 ## License
 
