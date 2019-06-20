@@ -59,9 +59,9 @@ Default value: all versions in the `input path`.
 
 #### **Level**
 Indicates the granularity level of the Sensitivity Analysis to perform. Supports three options:
-* smell-instance. Individually analyses the detected smells. The output is a ranking of _smells_. 
-* smell-type. Group smells according to their types. The output is a ranking of _smell types_.
-* package-group. Group smells according to the package their affect. In the case of cycles, the smell is assigned to every package involved in the cycle. The grouping works considering the set of top level packages. The output is a ranking of _packages_.
+* `smell-instance`. Individually analyses the detected smells. The output is a ranking of _smells_. 
+* `smell-type`. Group smells according to their types. The output is a ranking of _smell types_.
+* `package-group`. Group smells according to the package their affect. In the case of cycles, the smell is assigned to every package involved in the cycle. The grouping works considering the set of top level packages. The output is a ranking of _packages_.
 Default value: `smell-instance`.
 
 #### **Sobol**
