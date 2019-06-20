@@ -29,7 +29,7 @@ Note that we are specifying that only two versions are included in the analysis.
 
 So, the command line invocation will look like:
 ```
-$ java -jar ArchitecturalDebtSensitivityAnalysis-1.0.0-runnable.jar -path E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph -index sonargraph -versions hadoop-0.14.0-core_2019-06-18_21-33-29 hadoop-0.15.0-core_2019-06-18_21-35-10 -sobol
+$ java -jar ArchitecturalDebtSensitivityAnalysis-1.0.0-runnable.jar -path \sensitivity-analysis-pipeline\test-input-sonargraph -index sonargraph -versions hadoop-0.14.0-core_2019-06-18_21-33-29 hadoop-0.15.0-core_2019-06-18_21-35-10 -sobol
 ```
 In the output we will be seeing:
 
@@ -111,7 +111,7 @@ Once everything is set, the actual Sobol analysis starts.
 [main] INFO  sensitivityAnalysis.sobol.DefaultSA - SENSITIVITY ANALYSIS - default
 [main] INFO  sensitivityAnalysis.sobol.DefaultSA - ===============================
 [main] INFO  sensitivityAnalysis.sobol.SAnalysis - 1. Generating parameters (2) and ranges ...
-[main] INFO  sensitivityAnalysis.sobol.SAnalysis -         output file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
+[main] INFO  sensitivityAnalysis.sobol.SAnalysis -         output file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
 [main] DEBUG sensitivityAnalysis.sobol.SAnalysis - 	range for cd2 0.4 0.4
 [main] DEBUG sensitivityAnalysis.sobol.SAnalysis - 	range for cd1 336.40000000000003 396.90000000000003
 [main] DEBUG sensitivityAnalysis.sobol.SAnalysis - 	skipped: 1
@@ -119,18 +119,18 @@ Once everything is set, the actual Sobol analysis starts.
  Once the ranges are defined, parameters are sampled.
 ```
 [main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl - 2. Sampling parameters (MOEA)...
-[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     input file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
-[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     output file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameterValues.txt
+[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     input file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
+[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     output file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameterValues.txt
 ```
 ```
 [main] INFO  sensitivityAnalysis.sobol.SAnalysis - 3. Reading (and evaluating) sampled parameters ...
-[main] INFO  sensitivityAnalysis.sobol.SAnalysis -         input file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameterValues.txt
-[main] INFO  sensitivityAnalysis.sobol.SAnalysis -         output file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\objectiveValues.txt
+[main] INFO  sensitivityAnalysis.sobol.SAnalysis -         input file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameterValues.txt
+[main] INFO  sensitivityAnalysis.sobol.SAnalysis -         output file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\objectiveValues.txt
 [main] INFO  sensitivityAnalysis.sobol.SAnalysis -   End of model runs
 [main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl - 4. Running Sobol (MOEA) ...
-[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     parameters file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
-[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     input file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\objectiveValues.txt
-[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     output file-->  E:\test_arcanSA\sensitivity-analysis-pipeline\test-input-sonargraph\sa\sobolIndices.txt
+[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     parameters file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\parameters.txt
+[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     input file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\objectiveValues.txt
+[main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     output file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\sobolIndices.txt
 ```
 
 Finally! The analysis is done! From experiments with projects with a large number of smells, we observed that the computational efforts required by Sobol might increase rapidly with the number of variables. Hence, more computationally efficient alternatives will be explored in the future.
@@ -146,10 +146,10 @@ The pipeline generates two outputs. In the standard output we will see the ranke
 Top 1 Ranked List of smells
 1. cd1 org.apache.hadoop.conf;org.apache.hadoop.dfs;org.apache.hadoop.filecache;org.apache.hadoop.fs;org.apache.hadoop.io;org.apache.hadoop.io.compress;org.apache.hadoop.io.compress.lzo;org.apache.hadoop.io.compress.zlib;org.apache.hadoop.io.retry;org.apache.hadoop.ipc;org.apache.hadoop.mapred;org.apache.hadoop.mapred.lib;org.apache.hadoop.net;org.apache.hadoop.util
 ```
-An additional `.csv` file will be created, whose name will follow the convention `smellRanking_LEVEL.csv`. In this case, the following file will be created:
+An additional `.csv` file will be created, whose name will follow the convention `smellRanking__FIRST-VERSION_LAST-VERSION_LEVEL.csv`. In this case, the following file will be created:
 ```
 sensitivity-analysis-pipeline-demonstration/test-input-sonargraph/
-├── smellRanking_smell-instance.csv
+├── smellRanking__hadoop-0.14.0-core_2019-06-18_21-33-29_hadoop-0.15.0-core_2019-06-18_21-35-10_smell-instance.csv
 ```
 The file includes:
 * _Element_. A Smell identifier, the name of a package or a smell type.
