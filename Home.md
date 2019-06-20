@@ -12,10 +12,12 @@ The main functionality of the _Sen4Smells_ is providing assistence to engineers 
 
 This wiki provides some pages to get started (see also the list on the right hand side)
 
-* [Software Architecture](): Describes the architecture of the softare.
-* [Getting Started](https://github.com/tommantonela/Sen4Smells/wiki/Getting-Started): Describes the features of _Sen4Smells_, how to get the tool and its main dependencies.
-* [Using _Sen4Smells in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code): Describes how to get the sources and use the library on your own Java project.
-* [CMD Configuration](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example): Provides a walk-through of the command line options and an example of use.
+* [Software Architecture](https://github.com/tommantonela/Sen4Smells/wiki/Software-Architecture). Describes the architecture of the softare.
+* [Getting Started](https://github.com/tommantonela/Sen4Smells/wiki/Getting-Started). Describes the features of _Sen4Smells_, how to get the tool and its main dependencies.
+* [Using _Sen4Smells_ in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code). Describes how to get the sources and use the library on your own Java project.
+  * [Extending _Sen4Smells_](https://github.com/tommantonela/Sen4Smells/wiki/Extending-the-Sen4Smells). Explains how to extend _Sen4Smells_ to support additional Debt Indexes.
+* [CMD Configuration](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example). Provides a walk-through of the command line options.
+  * [CMD Usage Example](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example). Provides usage examples for both supported Debt Indexes.
 
 ## License
 
