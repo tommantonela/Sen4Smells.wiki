@@ -1,15 +1,17 @@
-This page provides a walkthrough to two usage examples. One for each available parameterisations.
+This page provides a walkthrough to the usage of the **Sonargraph & Structural Debt Index** parameterisation.
 
 A video demonstrating usage cases can be found at https://youtu.be/XKmj7RQRvn4.
+
+For an example based on Arcan & Architectural Debt Index, check the [_CMD Usage Example: Arcan & Architectural Debt Index_](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example:-Arcan-&-Architectural-Debt-Index) page.
+
+#### Preparing the files
 
 All the files used in this examples can be found under the folder `sensitivity-analysis-pipeline-demonstration`.
 
 This walkthrough assumes that all needed files were downloaded. Please refer to [Using Sen4Smells in your Java Code
 ](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code) for more information on how to download and build _Sen4Smells_.
 
-### SonarGraph & Structural Debt Index Example
-
-For this example we will be using the following files:
+For this example we will be using the following folder:
 ```
 sensitivity-analysis-pipeline-demonstration/test-input-sonargraph/
 ├── hadoop-0.14.0-core_2019-06-18_21-33-29.xml
@@ -17,6 +19,8 @@ sensitivity-analysis-pipeline-demonstration/test-input-sonargraph/
 ├── hadoop-0.16.0-core_2019-06-18_21-37-01.xml
 ├── hadoop-0.17.0-core_2019-06-18_21-40-32.xml
 ```
+
+#### Running the command
 
 For executing this analysis we will need the following configurations:
 ```
@@ -29,7 +33,7 @@ Note that we are specifying that only two versions are included in the analysis.
 
 So, the command line invocation will look like:
 ```
-$ java -jar ArchitecturalDebtSensitivityAnalysis-1.0.0-runnable.jar -path \sensitivity-analysis-pipeline\test-input-sonargraph -index sonargraph -versions hadoop-0.14.0-core_2019-06-18_21-33-29 hadoop-0.15.0-core_2019-06-18_21-35-10 -sobol
+$ java -jar Sen4Smells.jar -path \sensitivity-analysis-pipeline\test-input-sonargraph -index sonargraph -versions hadoop-0.14.0-core_2019-06-18_21-33-29 hadoop-0.15.0-core_2019-06-18_21-35-10 -sobol
 ```
 In the output we will be seeing:
 
@@ -164,13 +168,3 @@ For this execution, we will obtain the following file:
 element | description | firstOrder | confidenceFirstOrder | totalOrder | confidenceTotalOrder
 | --- | --- | --- | --- | --- | --- |
 cd1 | org.apache.hadoop.conf;org.apache.hadoop.dfs;org.apache.hadoop.filecache;org.apache.hadoop.fs;org.apache.hadoop.io;org.apache.hadoop.io.compress;org.apache.hadoop.io.compress.lzo;org.apache.hadoop.io.compress.zlib;org.apache.hadoop.io.retry;org.apache.hadoop.ipc;org.apache.hadoop.mapred;org.apache.hadoop.mapred.lib;org.apache.hadoop.net;org.apache.hadoop.util | 0.9992403263943789 | 0.03729718563806034 | 0.9992399669769156 | 0.03588585171200465
-
-
-### Arcan & Architectural Debt Index Example
-
-
-##### Smell Information Extraction
-
-##### Smell History Building
-
-##### Sensitivity Analysis
