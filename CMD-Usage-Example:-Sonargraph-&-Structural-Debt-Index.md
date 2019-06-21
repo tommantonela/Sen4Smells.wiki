@@ -29,7 +29,9 @@ For executing this analysis we will need the following configurations:
 -sobol
 -versions hadoop-0.14.0-core_2019-06-18_21-33-29 hadoop-0.15.0-core_2019-06-18_21-35-10
 ```
-Note that we are specifying that only two versions are included in the analysis. As we are not specifying `level` the default `smell-instace` will be used.
+Note that:
+* We are specifying that only two versions are included in the analysis. 
+* As we are not specifying `level` the default `smell-instace` will be used.
 
 So, the command line invocation will look like:
 ```
@@ -78,7 +80,9 @@ cd | org.apache.hadoop.metrics;org.apache.hadoop.metrics.spi_structuraldebtindex
 cd | org.apache.hadoop.metrics;org.apache.hadoop.metrics.spi_parserdependenciestoremove | 6.0 | 6.0 
 cd | org.apache.hadoop.metrics;org.apache.hadoop.metrics.spi_componentdependenciestoremove | 2.0 | 2.0
 
-Note that each row represents a combination of a smell with a feature separated by `_`. For example, the last row holds the scores of the `componentdependenciestoremove` for the smell `org.apache.hadoop.metrics;org.apache.hadoop.metrics.spi`. Each column represents one of the analysed system versions. 
+Note that:
+* Each row represents a combination of a smell with a feature separated by `_`. For example, the last row holds the scores of the `componentdependenciestoremove` for the smell `org.apache.hadoop.metrics;org.apache.hadoop.metrics.spi`. 
+* Each column represents one of the analysed system versions. 
 
 As we are interesting in analysing the Architectural Smells appearing the current version (i.e., the last known
 version), and how they affect the Debt Index, we will only keep the smells appearing in such version. As a result, we will be studying the current behaviour of smells as explained through the history of the smell features in the past versions. In this particular example, the filtering will not have any effect as all discovered smells appear in the last selected version.
@@ -137,7 +141,7 @@ Once everything is set, the actual Sobol analysis starts.
 [main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl -     output file-->  \sensitivity-analysis-pipeline\test-input-sonargraph\sa\sobolIndices.txt
 ```
 
-Finally! The analysis is done! From experiments with projects with a large number of smells, we observed that the computational efforts required by Sobol might increase rapidly with the number of variables. Hence, more computationally efficient alternatives will be explored in the future.
+Finally, the analysis is done! From experiments with projects with a large number of smells, we observed that the computational efforts required by Sobol might increase rapidly with the number of variables. Hence, more computationally efficient alternatives will be explored in the future.
 
 ```
 [main] INFO  sensitivityAnalysis.sobol.SobolMOEAImpl - == Done!
@@ -147,7 +151,8 @@ Finally! The analysis is done! From experiments with projects with a large numbe
 The pipeline generates two outputs. In the standard output we will see the ranked smells (or packages or smell types according to the selected granularity analysis) according to their total effect size. In this case, as we could only analyse the effect of only one smell, only one smell is printed.
 ```
 ======================================
-Top 1 Ranked List of smells
+Top 1 ranked list of affected components
+
 1. cd1 org.apache.hadoop.conf;org.apache.hadoop.dfs;org.apache.hadoop.filecache;org.apache.hadoop.fs;org.apache.hadoop.io;org.apache.hadoop.io.compress;org.apache.hadoop.io.compress.lzo;org.apache.hadoop.io.compress.zlib;org.apache.hadoop.io.retry;org.apache.hadoop.ipc;org.apache.hadoop.mapred;org.apache.hadoop.mapred.lib;org.apache.hadoop.net;org.apache.hadoop.util
 ```
 An additional `.csv` file will be created, whose name will follow the convention `smellRanking__FIRST-VERSION_LAST-VERSION_LEVEL.csv`. In this case, the following file will be created:
