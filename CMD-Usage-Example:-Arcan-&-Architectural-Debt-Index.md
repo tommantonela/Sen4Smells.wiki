@@ -266,9 +266,9 @@ Then, the Sensitivity Analysis starts by selecting the potential smells to analy
 ```
 [main] INFO  smellhistory.SmellFactory - Preparing smells for Sensitivity Analysis ...
 [main] INFO  smellhistory.SmellFactory -  Versions to analyse: [camel-core-2.2.0, camel-core-2.3.0, camel-core-2.4.0, camel-core-2.5.0] 
-[main] INFO  smellhistory.SmellFactory - Smells read: 102
+[main] INFO  smellhistory.SmellFactory - Smells read: 105
     CD: 88
-    UD: 11
+    UD: 14
     HL: 3
 [main] INFO  smellhistory.TimedGraph - Creating timed graph ... for CDs (only)
 [main] INFO  smellhistory.TimedGraph - Checking for blanks ...
