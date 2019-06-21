@@ -151,7 +151,7 @@ Finally, the analysis is done! From experiments with projects with a large numbe
 The pipeline generates two outputs. In the standard output we will see the ranked smells (or packages or smell types according to the selected granularity analysis) according to their total effect size. In this case, as we could only analyse the effect of only one smell, only one smell is printed.
 ```
 ======================================
-Top 1 ranked list of affected components
+Top 1 ranked list of affected elements
 
 1. cd1 org.apache.hadoop.conf;org.apache.hadoop.dfs;org.apache.hadoop.filecache;org.apache.hadoop.fs;org.apache.hadoop.io;org.apache.hadoop.io.compress;org.apache.hadoop.io.compress.lzo;org.apache.hadoop.io.compress.zlib;org.apache.hadoop.io.retry;org.apache.hadoop.ipc;org.apache.hadoop.mapred;org.apache.hadoop.mapred.lib;org.apache.hadoop.net;org.apache.hadoop.util
 ```
