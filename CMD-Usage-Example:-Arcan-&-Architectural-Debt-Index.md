@@ -2,8 +2,7 @@ This page provides a walkthrough to the usage of the **Arcan & Architectural Deb
 
 A video demonstrating usage cases can be found at https://youtu.be/XKmj7RQRvn4.
 
-For an example based on Sonargraph & Structural Debt Index, check the [_CMD Usage Example: Sonargraph & Structural Debt Index
-_](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example:-Sonargraph-&-Structural-Debt-Index) page.
+For an example based on Sonargraph & Structural Debt Index, check the [_CMD Usage Example: Sonargraph & Structural Debt Index_](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example:-Sonargraph-&-Structural-Debt-Index) page.
 
 #### Preparing the files
 
