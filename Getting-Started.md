@@ -19,7 +19,7 @@ To use _Sen4Smells_, you need Java 1.8 or superior, which can be downloaded from
 Source code is hosted on Github.
 You can download this project in [zip](https://github.com/tommantonela/Sen4Smells/archive/master.zip) format.
 
-Also, you can download the [jar]() file of the proyect, which includes all dependencies.
+Also, you can download the [jar](https://github.com/tommantonela/Sen4Smells/releases/latest) file of the proyect, which includes all dependencies.
 
 Finally, you can clone the project with Git by running:
 
