@@ -16,9 +16,9 @@ This wiki provides some pages to get started (see also the list on the right han
 * [Getting Started](https://github.com/tommantonela/Sen4Smells/wiki/Getting-Started). Describes the features of _Sen4Smells_, how to get the tool and its main dependencies.
 * [Using _Sen4Smells_ in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code). Describes how to get the sources and use the library on your own Java project.
   * [Extending _Sen4Smells_](https://github.com/tommantonela/Sen4Smells/wiki/Extending-the-Sen4Smells). Explains how to extend _Sen4Smells_ to support additional Debt Indexes.
-* [CMD Configuration](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Example). Provides a walk-through of the command line options.
-  * [CMD Usage Example](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example). Provides usage examples for both supported Debt Indexes.
-
+* [CMD Configuration](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Configuration). Provides a walk-through of the command line options.
+  * [CMD Usage Example: Sonargraph & Structural Debt Index](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example:-Sonargraph-&-Structural-Debt-Index). Provides a walkthrough to the usage of the _Sonargraph & Structural Debt Index_ parameterisation.
+  * [CMD Usage Example: Arcan & Architectural Debt Index](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example:-Arcan-&-Architectural-Debt-Index). Provides a walkthrough to the usage of the _Arcan & Architectural Debt Index_ parameterisation.
 ## License
 
 _Sen4Smells_ is licenced under the Apache License V2.0. 
