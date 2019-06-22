@@ -6,7 +6,7 @@ The main functionality of the _Sen4Smells_ is providing assistence to engineers 
 
 * Prioritisation of Architecture-sensitive Smells based on Technical Debt Indexes.
 * Costumisable Technical Debt Indexes.
-* Three abstraction levels of analysis. 
+* Three granularity (or abstraction) levels of analysis. 
 
 ## Documentation
 
