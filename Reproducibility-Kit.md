@@ -1,6 +1,6 @@
 This repository is a companion page for the paper:
 
-_“A Sensitivity Analysis for an Architectural Debt Index based on Architectural Smells”_. Antonela Tommasel, J. Andres Diaz-Pace, Ilaria Pigazzini, and Francesca Arcelli Fontana. (2019)
+_“An Evolutionary Analysis of a Technical DebtIndex for Identifying Architecture-sensitive Smells”_. (2019)
 
 
 ## Abstract
