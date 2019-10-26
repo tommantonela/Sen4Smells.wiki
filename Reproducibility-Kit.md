@@ -1,6 +1,6 @@
 This repository is a companion page for the paper:
 
-_“An Evolutionary Analysis of a Technical DebtIndex for Identifying Architecture-sensitive Smells”_. (2019)
+_“An Evolutionary Analysis of a Technical Debt Index for Identifying Architecture-sensitive Smells”_. (2019)
 
 
 ## Abstract
