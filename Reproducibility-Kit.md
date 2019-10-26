@@ -1,5 +1,3 @@
-# Sensitivity Analysis
-
 This repository is a companion page for the paper:
 
 _“A Sensitivity Analysis for an Architectural Debt Index based on Architectural Smells”_. Antonela Tommasel, J. Andres Diaz-Pace, Ilaria Pigazzini, and Francesca Arcelli Fontana. (2019)
@@ -7,7 +5,8 @@ _“A Sensitivity Analysis for an Architectural Debt Index based on Architectura
 
 ## Abstract
 
-Architectural debt indexes are a common metric-based approach for assessing the quality of a software system, which focuses on (and tries to quantify) design degradation symptoms. To be of practical usage, an architectural debt index is expected to guide engineers in identifying design issues, such as smells, that might negatively affect system evolution. In this context, a decomposition approach of a particular debt index, called ADI, is proposed. The ADI computation is based on scoring features (e.g., severity and dependencies) related to the architectural smells of the system. On this basis, we perform a sensitivity analysis of the ADI features in order to determine the most influential elements causing ADI variations over system versions. By means of these decomposition and sensitivity analysis techniques, we can prioritize key architectural smells that, due to their variations or instability, should be brought to the engineers’ attention. An initial evaluation with a range of versions for three open-source systems has shown correlations between smells detected with our approach and maintenance/development issues reported for the systems.
+Technical debt indexes are a metric-based approach for assessing the quality of a software system, which focuses on (and tries to quantify) different degradation symptoms. To be of practical usage, a technical debt index is expected to guide engineers in identifying  issues that might negatively affect system evolution and maintenance. In this study, we consider an index proposed in the literature, called Architectural Debt Index (ADI), which is based on the detection of architectural smells and the computation of their severity and other features.
+On this basis, we perform a sensitivity analysis of the ADI values in order to determine the most influential elements (e.g., smells, packages) causing ADI variations over system versions. Also, we propose a decomposition of the ADI into its constitutive elements. By means of these decomposition and sensitivity analysis techniques for a given debt index, we can prioritize key architectural smells that, due to their variations or instability, should be brought to the engineers' attention. An initial evaluation with a range of versions for three open-source systems has shown correlations between the smells detected and ranked with our approach and maintenance/development issues reported for the systems.
 
 ## Replication material
 
@@ -23,26 +22,22 @@ For each system, the following artefacts are provided:
 1. **Smells and ADI features computed by Arcan for the different system versions**
    - _ArchitecturalDebtEstimation_smell_evolution__<system -version-span>_ (CSV file): It tracks the behavior of smells across system versions in terms of the four features on which the ADI score is based on (SeverityScore, PageRank, TotNumOfSetOfElements and NumSetOfElement). Each row of the file represents a smell and a feature (thus, a smell is described in four rows), and each column represents a system version.
   
-2. **Results of both the Morris and Sobol sensitivity methods for key smells**
+2. **Results of the Sobol method for key smells**
    - _parameters file_:  each variable (smell) and its range of value
    - _parameterValues file_: the values sampled by the sensitivity method for the parameters
    - _objectiveValues file_: the global ADI computed out of the parameter values
-   - _morrisIndices file_: the Morris indices for the parameter and objective values
    - _sobolIndices file_: the Sobol indices for the parameter and objective values
-   - _morrisSmellRanking_: the ranking of key smells resulting from the Morris indices
    - _sobolSmellRanking_: the ranking of key smells resulting from the Sobol indices
 
 
 3. **Top-level packages for the different system versions**
    - _TXT file: it contains all system packages for all the analyzed versions. Only the last version was used in the experiments.
 
-4. **Results of both the Morris and Sobol sensitivity methods for key packages**
+4. **Results of the Sobol method for key packages**
    - _parameters file_:  each variable (smell) and its range of value
    - _parameterValues file_: the values sampled by the sensitivity method for the parameters
    - _objectiveValues file_: the global ADI computed out of the parameter values
-   - _morrisIndices file_: the Morris indices for the parameter and objective values
    - _sobolIndices file_: the Sobol indices for the parameter and objective values
-   - _morrisPackageRanking_: the ranking of key packages resulting from the Morris indices
    - _sobolPackageRanking_: the ranking of key packages resulting from the Sobol indices
 
 5. **Analysis of issues for the different versions** 
@@ -121,8 +116,7 @@ The Arcan tool used for detecting the architectural smells is available here: ht
 
 - The SALib library (Python) for running the sensitivity analysis on input parameters (i.e., smells or packages) is available here: https://github.com/SALib/SALib 
 
-These are quick tutorials on how to run SALib to process the sensitivity files above:
-- For Morris https://waterprogramming.wordpress.com/2013/09/23/method-of-morris-elementary-effects-using-salib/
+This is a quick tutorial on how to run SALib to process the sensitivity files above:
 - For Sobol https://waterprogramming.wordpress.com/2013/08/05/running-sobol-sensitivity-analysis-using-salib/
 
 The objective values (or model values) for the sensitivity analysis are obtained with the ADI formula: 
