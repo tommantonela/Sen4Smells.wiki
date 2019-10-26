@@ -6,5 +6,5 @@
   * [CMD Usage Example: Arcan & Architectural Debt Index](https://github.com/tommantonela/Sen4Smells/wiki/CMD-Usage-Example:-Arcan-&-Architectural-Debt-Index)
 * [Using _Sen4Smells_ in your Java code](https://github.com/tommantonela/Sen4Smells/wiki/Using-Sen4Smells-in-your-Java-Code)
   * [Extending _Sen4Smells_](https://github.com/tommantonela/Sen4Smells/wiki/Extending-Sen4Smells)
-* [Reproducibility Kit] (https://github.com/tommantonela/Sen4Smells/wiki/Reproducibility-Kit)
+* [Reproducibility Kit](https://github.com/tommantonela/Sen4Smells/wiki/Reproducibility-Kit)
 
