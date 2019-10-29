@@ -11,9 +11,9 @@ On this basis, we perform a sensitivity analysis of the ADI values in order to d
 ## Replication material
 
 This repository contains the datasets for the 3 analyzed systems, namely:
- - [Apache Camel](https://github.com/tommantonela/ecsa-2019/tree/master/Apache-Camel)
- - [Apache CxF](https://github.com/tommantonela/ecsa-2019/tree/master/Apache-Cxf)
- - [Hibernate](https://github.com/tommantonela/ecsa-2019/tree/master/Hibernate)
+ - [Apache Camel](https://github.com/tommantonela/Sen4Smells/tree/master/reproducibility-kit/Apache-Camel)
+ - [Apache CxF](https://github.com/tommantonela/Sen4Smells/tree/master/reproducibility-kit/Apache-Cxf)
+ - [Hibernate](https://github.com/tommantonela/Sen4Smells/tree/master/reproducibility-kit/Hibernate)
 
 ### Files
 
